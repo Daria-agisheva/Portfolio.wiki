@@ -10,7 +10,7 @@ State Transition составлена для интернет-магазина W
 
 **Wildberries** - интернет-магазин, на котором можно выбрать товары из различных категорий, оформить заказ с доставкой в пункт выдачи или курьером на выбранный адреc
 
-![Wildberries State Transition](https://user-images.githubusercontent.com/103635305/163998767-55edcc5f-f596-4508-b116-bca0a4ee5951.jpg)
+![Wildberries State Transition](https://user-images.githubusercontent.com/103635305/163999060-c0a2d79a-ad71-494a-a540-a10dbb767849.png)
 
 
-[Посмотреть в хорошем качестве](Wildberries State Transition.jpg)
+[Посмотреть в хорошем качестве](https://github.com/Daria-agisheva/Portfolio/blob/main/Wildberries%20State%20Transition.png)
