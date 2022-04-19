@@ -21,8 +21,8 @@ _Здесь находятся примеры сделанной мной тес
 
 
 ### Примеры State Transition:
-* ** [Состояния поста в web-версии Instagram](https://github.com/Daria-agisheva/Portfolio/wiki/State-Transition#%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)**
-* ** [Состояния заказа в интернет-магазине Wildberries](https://github.com/Daria-agisheva/Portfolio/wiki/State-Transition#%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-1)**
+* **[Состояния поста в web-версии Instagram](https://github.com/Daria-agisheva/Portfolio/wiki/State-Transition#%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)**
+* **[Состояния заказа в интернет-магазине Wildberries](https://github.com/Daria-agisheva/Portfolio/wiki/State-Transition#%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-1)**
 
 ### Пример технического задания в графическом виде: 
 **[Взаимодействие с пользователем в Instagram web-версии](https://github.com/Daria-agisheva/Portfolio/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%BC-%D0%B2%D0%B8%D0%B4%D0%B5)**
