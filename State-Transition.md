@@ -2,6 +2,9 @@ State Transition составлена для веб-версии Instagram
 
 ### Название:
 Состояния поста в web-версии Instagram
+![Instagram State Transition](https://user-images.githubusercontent.com/103635305/164005948-572e7202-1137-4ef4-aaf3-d347806ebc3a.jpg)
+
+[Посмотреть в хорошем качестве](https://github.com/Daria-agisheva/Portfolio/blob/main/Instagram%20State%20Transition.jpg)
 
 ***
 State Transition составлена для интернет-магазина Wildberries
