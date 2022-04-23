@@ -4,7 +4,7 @@
 
 State Transition составлена для веб-версии Instagram
 
-### <a name='One"> </a> Название:
+### <a name="One"> </a> Название:
 Состояния поста в web-версии Instagram
 ![Instagram State Transition](https://user-images.githubusercontent.com/103635305/164005948-572e7202-1137-4ef4-aaf3-d347806ebc3a.jpg)
 
@@ -12,7 +12,7 @@ State Transition составлена для веб-версии Instagram
 
 ***
 State Transition составлена для интернет-магазина Wildberries
-### <a name='Two"> </a> Название:
+### <a name="Two"> </a> Название:
 Состояния заказа в интернет-магазине Wildberries
 
 **Wildberries** - интернет-магазин, на котором можно выбрать товары из различных категорий, оформить заказ с доставкой в пункт выдачи или курьером на выбранный адреc
